@@ -1,0 +1,15 @@
+=== HASIL ANALISIS SVM ===
+Total Data Asli : 569
+Data Training   : 560 (Sesuai request '560')
+Data Testing    : 9
+
+Akurasi Model   : 1.0000 (100.00%)
+
+--- Confusion Matrix ---
+True Negative (TN) : 8
+False Positive (FP): 0
+False Negative (FN): 0
+True Positive (TP) : 1
+
+--- Prediksi Data Test ---
+['M', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B']
